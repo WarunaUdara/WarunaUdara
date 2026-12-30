@@ -1,4 +1,4 @@
-<a href="https://www.warunaudara.me/"><img src="./assets/signature.svg" width="100%" alt="Waruna Udara — Visit my portfolio"></a>
+<a href="https://www.warunaudara.me/"><img src="./assets/vault-horizon.svg" width="100%" alt="Waruna Udara — Visit my portfolio"></a>
 
 <p align="center"><strong>Full-stack developer &amp; cloud engineer based in Sri&nbsp;Lanka.</strong></p>
 
